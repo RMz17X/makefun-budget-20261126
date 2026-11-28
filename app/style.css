@@ -12,7 +12,7 @@ h1 { font-size: 28px; margin: 4px 0 4px; }
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
 .card { background: #fff; border: 1px solid #dfe5ec; border-radius: 12px; padding: 16px; }
 .card .label { font-size: 13px; color: #5a6b80; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-.card .big { font-size: 28px; font-weight: 800; margin-top: 4px; }
+.card .big { font-size: 28px; font-weight: 800; margin-top: 4px; white-space: nowrap; }
 .card .note { font-size: 13px; color: #5a6b80; margin-top: 2px; }
 .pos { color: #1a7a4c; } .neg { color: #c0392b; }
 .grid2 { display: grid; grid-template-columns: 1.2fr .8fr; gap: 14px; }
