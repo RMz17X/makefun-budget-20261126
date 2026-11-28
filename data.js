@@ -5,11 +5,11 @@ export const seed = {
   income: 4850,
   budgets: [
     { category: "Housing", budget: 1450, spent: 1450 },
-    { category: "Food", budget: 720, spent: 486 },
-    { category: "Transport", budget: 380, spent: 241 },
-    { category: "Utilities", budget: 310, spent: 268 },
-    { category: "Entertainment", budget: 200, spent: 176 },
-    { category: "Health", budget: 240, spent: 95 },
+    { category: "Food", budget: 720, spent: 292 },
+    { category: "Transport", budget: 380, spent: 104 },
+    { category: "Utilities", budget: 310, spent: 214 },
+    { category: "Entertainment", budget: 200, spent: 38 },
+    { category: "Health", budget: 240, spent: 27 },
     { category: "Savings", budget: 800, spent: 800 },
   ],
   transactions: [
@@ -44,7 +44,7 @@ export const seed = {
     { month: "Aug", spent: 3260 },
     { month: "Sep", spent: 3510 },
     { month: "Oct", spent: 3290 },
-    { month: "Nov", spent: 3412 },
+    { month: "Nov", spent: 2925 },
   ],
 };
 export const categories = ["Housing", "Food", "Transport", "Utilities", "Entertainment", "Health", "Savings", "Income", "Other"];
